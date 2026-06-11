@@ -1,0 +1,142 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+
+body{
+    padding:30px;
+
+    
+    
+}
+
+.container{
+    width:100%;
+    display:grid;
+    gap:10px;
+    border-radius: 20px;
+    grid-template-columns:1fr 1fr;
+    grid-template-rows: 500px 500px 500px 600px 300px 600px;
+    grid-template-areas:
+     "logo logo"
+     "mark sub"
+     "paleta paleta"
+     "tipografia tipografia"
+     "mockup mockup1"
+     "mockup2 mockup2"
+     "mockup2 mockup2"
+    
+}
+
+
+.logo{
+    grid-area:logo;
+
+}
+.logo img{
+    border-radius: 20px 20px 0px 0px;
+    background-color: aliceblue;
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+    object-position:center;
+
+}
+
+.mark{
+    grid-area: mark;
+
+}
+.mark img{
+    background-color: black;
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+    object-position:center;
+}
+
+.sub{
+    grid-area:sub;
+    
+}
+
+.sub img{
+    background-color: bisque;
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+    object-position:center;
+}
+.paleta{
+    background-color: aqua;
+    grid-area:paleta;
+}
+
+.paleta img{
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+    object-position:center;
+}
+
+
+.tipografia{
+    background-color: black;
+    grid-area:tipografia;
+
+}
+
+.tipografia img{
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+    object-position:center;
+
+}
+
+.mockup{
+    background-color: aliceblue;
+    grid-area:mockup;
+
+}
+
+.mockup img{
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+    object-position:center;
+}
+
+.mockup1{
+    background-color:aqua;
+    grid-area: mockup1;
+
+}
+
+.mockup1 img{
+    width: 100%;
+    height:100%;
+    object-fit:fill;
+    object-position:center;
+
+}
+
+.mockup2{
+
+    background-color: bisque;
+    grid-area:mockup2;
+  
+
+}
+
+.mockup2 img{
+    border-radius: 20px;
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+    object-position:center;
+    
+
+}
